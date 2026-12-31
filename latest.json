@@ -1,0 +1,1756 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "articleCount": 16,
+  "articles": [
+    {
+      "id": "starter_t1_cafe",
+      "date": "2026-12-30",
+      "level": "TOPIK 1",
+      "category": "Daily Life",
+      "source": "GoKorea Starter",
+      "sourceUrl": "",
+      "localImage": "",
+      "readMinutes": 2,
+      "titleKo": "서울의 작은 카페",
+      "titleRoman": "seourui jageun kape",
+      "titleEn": "A Small Cafe in Seoul",
+      "paragraphs": [
+        {
+          "ko": "오늘 오후에 친구와 서울 카페에 갔어요.",
+          "roman": "oneul ohue chinguwa seoul kapee gasseoyo.",
+          "en": "This afternoon, I went to a cafe in Seoul with my friend."
+        },
+        {
+          "ko": "저는 따뜻한 커피와 달콤한 빵을 주문했어요.",
+          "roman": "jeoneun ttatteutan keopiwa dalkomhan ppangeul jumunhaesseoyo.",
+          "en": "I ordered warm coffee and sweet bread."
+        },
+        {
+          "ko": "창밖에는 예쁜 꽃이 많이 피어 있었어요.",
+          "roman": "changbakkeneun yeppeun kkochi mani pieo isseosseoyo.",
+          "en": "Outside the window, many pretty flowers were in bloom."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "오늘",
+          "roman": "oneul",
+          "meaning": "today",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "오후",
+          "roman": "ohu",
+          "meaning": "afternoon",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "친구",
+          "roman": "chingu",
+          "meaning": "friend",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "서울",
+          "roman": "seoul",
+          "meaning": "Seoul",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "카페",
+          "roman": "kape",
+          "meaning": "cafe, coffee shops",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "커피",
+          "roman": "keopi",
+          "meaning": "coffee",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "많이",
+          "roman": "mani",
+          "meaning": "a lot of, many",
+          "pos": "Adverb",
+          "level": "TOPIK 1"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 71,
+        "TOPIK 2": 29,
+        "TOPIK 3": 0,
+        "TOPIK 4": 0,
+        "TOPIK 5": 0,
+        "TOPIK 6": 0
+      },
+      "quiz": [
+        {
+          "q": "글쓴이는 친구와 어디에 갔어요?",
+          "o": [
+            "서울의 작은 카페",
+            "도서관",
+            "기차역",
+            "병원"
+          ],
+          "a": 0,
+          "e": "'서울 카페에 갔어요'라고 했어요."
+        },
+        {
+          "q": "글쓴이는 무엇을 주문했어요?",
+          "o": [
+            "차가운 국과 밥",
+            "따뜻한 커피와 달콤한 빵",
+            "차와 과일",
+            "우유와 케이크"
+          ],
+          "a": 1,
+          "e": "'따뜻한 커피와 달콤한 빵을 주문했어요'라고 했어요."
+        }
+      ]
+    },
+    {
+      "id": "starter_t1_morning",
+      "date": "2026-12-30",
+      "level": "TOPIK 1",
+      "category": "Daily Life",
+      "source": "GoKorea Starter",
+      "sourceUrl": "",
+      "localImage": "",
+      "readMinutes": 2,
+      "titleKo": "나의 아침 루틴",
+      "titleRoman": "naui achim rutin",
+      "titleEn": "My Morning Routine",
+      "paragraphs": [
+        {
+          "ko": "저는 매일 아침 일곱 시에 일어나요.",
+          "roman": "jeoneun maeil achim ilgop sie ireonayo.",
+          "en": "I wake up at seven o'clock every morning."
+        },
+        {
+          "ko": "물 한 잔을 마시고 한국어 단어를 공부해요.",
+          "roman": "mul han janeul masigo hangugeo daneoreul gongbuhaeyo.",
+          "en": "I drink a glass of water and study Korean vocabulary."
+        },
+        {
+          "ko": "아침 공부 덕분에 하루가 즐거워요.",
+          "roman": "achim gongbu deokbune haruga jeulgeowoyo.",
+          "en": "Thanks to morning study, my day feels joyful."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "매일",
+          "roman": "maeil",
+          "meaning": "everyday",
+          "pos": "Adverb",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "아침",
+          "roman": "achim",
+          "meaning": "morning, breakfast",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "한국어",
+          "roman": "hangugeo",
+          "meaning": "Korean language",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "단어",
+          "roman": "daneo",
+          "meaning": "word",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "공부",
+          "roman": "gongbu",
+          "meaning": "study",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "덕분",
+          "roman": "deokbun",
+          "meaning": "thanks for, thanks to",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "하루",
+          "roman": "haru",
+          "meaning": "one day",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 86,
+        "TOPIK 2": 14,
+        "TOPIK 3": 0,
+        "TOPIK 4": 0,
+        "TOPIK 5": 0,
+        "TOPIK 6": 0
+      },
+      "quiz": [
+        {
+          "q": "글쓴이는 매일 몇 시에 일어나요?",
+          "o": [
+            "여섯 시",
+            "일곱 시",
+            "여덟 시",
+            "아홉 시"
+          ],
+          "a": 1,
+          "e": "'매일 아침 일곱 시에 일어나요'라고 했어요."
+        },
+        {
+          "q": "물을 마신 후에 무엇을 해요?",
+          "o": [
+            "운동해요",
+            "텔레비전을 봐요",
+            "한국어 단어를 공부해요",
+            "요리해요"
+          ],
+          "a": 2,
+          "e": "'물 한 잔을 마시고 한국어 단어를 공부해요'라고 했어요."
+        }
+      ]
+    },
+    {
+      "id": "starter_t2_hanok",
+      "date": "2026-12-30",
+      "level": "TOPIK 2",
+      "category": "Culture",
+      "source": "GoKorea Starter",
+      "sourceUrl": "",
+      "localImage": "",
+      "readMinutes": 3,
+      "titleKo": "북촌 한옥마을 산책",
+      "titleRoman": "bukchon hanongmaeul sanchaek",
+      "titleEn": "A Walk in Bukchon Hanok Village",
+      "paragraphs": [
+        {
+          "ko": "주말에 가족과 함께 북촌 한옥마을을 걸었어요.",
+          "roman": "jumare gajokgwa hamkke bukchon hanongmaeureul georeosseoyo.",
+          "en": "On the weekend, I walked through Bukchon Hanok Village with my family."
+        },
+        {
+          "ko": "전통 기와집들이 좁은 골목길을 따라 조용히 서 있었어요.",
+          "roman": "jeontong giwajipdeuri jobeun golmokgireul ttara joyonghi seo isseosseoyo.",
+          "en": "Traditional tile-roofed houses stood quietly along the narrow alleyways."
+        },
+        {
+          "ko": "우리는 전망대에서 서울 시내를 바라보며 사진을 많이 찍었어요.",
+          "roman": "urineun jeonmangdaeeseo seoul sinaereul barabomyeo sajineul mani jjigeosseoyo.",
+          "en": "We looked out over downtown Seoul from the viewpoint and took many photos."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "주말",
+          "roman": "jumal",
+          "meaning": "weekend",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "가족",
+          "roman": "gajok",
+          "meaning": "family",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "함께",
+          "roman": "hamkke",
+          "meaning": "together",
+          "pos": "Adverb",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "전통",
+          "roman": "jeontong",
+          "meaning": "tradition,convention",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "골목길",
+          "roman": "golmokgil",
+          "meaning": "alley",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "조용히",
+          "roman": "joyonghi",
+          "meaning": "quietly",
+          "pos": "Adverb",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "우리",
+          "roman": "uri",
+          "meaning": "we, us",
+          "pos": "Pronoun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "서울",
+          "roman": "seoul",
+          "meaning": "Seoul",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "시내",
+          "roman": "sinae",
+          "meaning": "downtown, city, stream",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "사진",
+          "roman": "sajin",
+          "meaning": "picture, photo",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "많이",
+          "roman": "mani",
+          "meaning": "a lot of, many",
+          "pos": "Adverb",
+          "level": "TOPIK 1"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 45,
+        "TOPIK 2": 36,
+        "TOPIK 3": 18,
+        "TOPIK 4": 0,
+        "TOPIK 5": 0,
+        "TOPIK 6": 0
+      },
+      "quiz": [
+        {
+          "q": "글쓴이는 누구와 북촌 한옥마을에 갔어요?",
+          "o": [
+            "회사 동료",
+            "가족",
+            "선생님",
+            "혼자"
+          ],
+          "a": 1,
+          "e": "'가족과 함께' 북촌 한옥마을을 걸었어요."
+        },
+        {
+          "q": "전망대에서 무엇을 했어요?",
+          "o": [
+            "사진을 많이 찍었어요",
+            "영화를 봤어요",
+            "신발을 샀어요",
+            "잠을 잤어요"
+          ],
+          "a": 0,
+          "e": "'서울 시내를 바라보며 사진을 많이 찍었어요'라고 했어요."
+        }
+      ]
+    },
+    {
+      "id": "starter_t2_subway",
+      "date": "2026-12-30",
+      "level": "TOPIK 2",
+      "category": "Travel",
+      "source": "GoKorea Starter",
+      "sourceUrl": "",
+      "localImage": "",
+      "readMinutes": 3,
+      "titleKo": "한국 지하철 타기",
+      "titleRoman": "hanguk jihacheol tagi",
+      "titleEn": "Riding the Korean Subway",
+      "paragraphs": [
+        {
+          "ko": "한국의 지하철은 깨끗하고 시간 약속을 아주 잘 지켜요.",
+          "roman": "hangugui jihacheoreun kkaekkeutago sigan yaksogeul aju jal jikyeoyo.",
+          "en": "Korea's subway is clean and very punctual."
+        },
+        {
+          "ko": "교통 카드 한 장만 있으면 버스나 지하철로 쉽게 갈아탈 수 있어요.",
+          "roman": "gyotong kadeu han jangman isseumyeon beoseuna jihacheollo swipge garatal su isseoyo.",
+          "en": "With just one transit card, you can easily transfer between buses and subways."
+        },
+        {
+          "ko": "역마다 영어와 한국어 안내 방송이 나와서 여행객도 편리해요.",
+          "roman": "yeongmada yeongeowa hangugeo annae bangsongi nawaseo yeohaenggaekdo pyeollihaeyo.",
+          "en": "Every station has English and Korean announcements, so it is convenient for travelers too."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "한국",
+          "roman": "hanguk",
+          "meaning": "Korea",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "지하철",
+          "roman": "jihacheol",
+          "meaning": "subway",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "시간",
+          "roman": "sigan",
+          "meaning": "time",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "약속",
+          "roman": "yaksok",
+          "meaning": "appointment, promise",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "아주",
+          "roman": "aju",
+          "meaning": "very, completely",
+          "pos": "Adverb",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "교통",
+          "roman": "gyotong",
+          "meaning": "traffic",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "카드",
+          "roman": "kadeu",
+          "meaning": "card",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "영어",
+          "roman": "yeongeo",
+          "meaning": "English",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "한국어",
+          "roman": "hangugeo",
+          "meaning": "Korean language",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "안내",
+          "roman": "annae",
+          "meaning": "Guidance, conducting",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "방송",
+          "roman": "bangsong",
+          "meaning": "broadcast",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 82,
+        "TOPIK 2": 18,
+        "TOPIK 3": 0,
+        "TOPIK 4": 0,
+        "TOPIK 5": 0,
+        "TOPIK 6": 0
+      },
+      "quiz": [
+        {
+          "q": "여행객에게 한국 지하철이 편리한 이유는 무엇이에요?",
+          "o": [
+            "요금이 무료라서",
+            "영어와 한국어 안내 방송이 나와서",
+            "침대가 있어서",
+            "쉬지 않아서"
+          ],
+          "a": 1,
+          "e": "'영어와 한국어 안내 방송이 나와서 여행객도 편리해요'라고 했어요."
+        },
+        {
+          "q": "교통 카드 한 장으로 무엇을 할 수 있어요?",
+          "o": [
+            "음식을 주문할 수 있어요",
+            "버스나 지하철로 쉽게 갈아탈 수 있어요",
+            "영화를 예매할 수 있어요",
+            "방문을 열 수 있어요"
+          ],
+          "a": 1,
+          "e": "교통 카드 한 장으로 버스나 지하철로 쉽게 갈아탈 수 있다고 했어요."
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_1",
+      "date": "2026-12-30",
+      "level": "TOPIK 3",
+      "category": "Korea News",
+      "source": "Yonhap News",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261230176800007",
+      "localImage": "",
+      "readMinutes": 3,
+      "titleKo": "[여자농구 중간순위] 30일",
+      "titleRoman": "[yeojanonggu junggansunwi] 30il",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "◇ KB스타뱅킹 2026-2027 여자프로농구 정규리그 중간순위(30일)",
+          "roman": "◇ KBseutabaengking 2026-2027 yeojapeurononggu jeonggyurigeu junggansunwi(30il)",
+          "en": ""
+        }
+      ],
+      "vocab": [],
+      "topikBreakdown": {
+        "TOPIK 1": 0,
+        "TOPIK 2": 0,
+        "TOPIK 3": 0,
+        "TOPIK 4": 0,
+        "TOPIK 5": 0,
+        "TOPIK 6": 0
+      },
+      "quiz": [
+        {
+          "q": "이 기사의 주제는 무엇입니까? (Yonhap News)",
+          "o": [
+            "Korea News",
+            "문법 연습",
+            "한글 노래",
+            "요리 레시피"
+          ],
+          "a": 0,
+          "e": "이 기사는 Yonhap News의 Korea News 기사입니다."
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_2",
+      "date": "2026-12-30",
+      "level": "TOPIK 4",
+      "category": "Korea News",
+      "source": "Yonhap News",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261230176900007",
+      "localImage": "",
+      "readMinutes": 3,
+      "titleKo": "[여자농구 부산전적] BNK 78-57 신한은행",
+      "titleRoman": "[yeojanonggu busanjeonjeok] BNK 78-57 sinhaneunhaeng",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "[여자농구 부산전적] BNK 78-57 신한은행",
+          "roman": "[yeojanonggu busanjeonjeok] BNK 78-57 sinhaneunhaeng",
+          "en": ""
+        }
+      ],
+      "vocab": [],
+      "topikBreakdown": {
+        "TOPIK 1": 0,
+        "TOPIK 2": 0,
+        "TOPIK 3": 0,
+        "TOPIK 4": 0,
+        "TOPIK 5": 0,
+        "TOPIK 6": 0
+      },
+      "quiz": [
+        {
+          "q": "이 기사의 주제는 무엇입니까? (Yonhap News)",
+          "o": [
+            "Korea News",
+            "문법 연습",
+            "한글 노래",
+            "요리 레시피"
+          ],
+          "a": 0,
+          "e": "이 기사는 Yonhap News의 Korea News 기사입니다."
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_3",
+      "date": "2026-12-30",
+      "level": "TOPIK 5",
+      "category": "Korea News",
+      "source": "Yonhap News",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261230177300007",
+      "localImage": "assets/reading/images/rss_20261230_3.jpg",
+      "readMinutes": 3,
+      "titleKo": "한국전력 4연승 질주…'구단 해체 논란' OK저축은행은 3연패",
+      "titleRoman": "hangukjeollyeok 4yeonseung jilju…'gudan haeche nollan' OKjeochugeunhaengeun 3yeonpae",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "(서울=연합뉴스) 이은정 기자 = 남자 프로배구 한국전력이 4연승을 질주하며 선두 자리를 지켰다.",
+          "roman": "(seoul=yeonhamnyuseu) ieunjeong gija = namja peurobaegu hangukjeollyeogi 4yeonseungeul jiljuhamyeo seondu jarireul jikyeotda.",
+          "en": ""
+        }
+      ],
+      "vocab": [
+        {
+          "word": "서울",
+          "roman": "seoul",
+          "meaning": "Seoul",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "기자",
+          "roman": "gija",
+          "meaning": "reporter",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "남자",
+          "roman": "namja",
+          "meaning": "man",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "자리",
+          "roman": "jari",
+          "meaning": "seat, location",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 75,
+        "TOPIK 2": 25,
+        "TOPIK 3": 0,
+        "TOPIK 4": 0,
+        "TOPIK 5": 0,
+        "TOPIK 6": 0
+      },
+      "quiz": [
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"Seoul\")",
+          "o": [
+            "닿다",
+            "거듭",
+            "볶음",
+            "서울"
+          ],
+          "a": 3,
+          "e": "\"서울\" (seoul) — Seoul"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"reporter\")",
+          "o": [
+            "의무",
+            "분명히",
+            "기자",
+            "돼지고기"
+          ],
+          "a": 2,
+          "e": "\"기자\" (gija) — reporter"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"man\")",
+          "o": [
+            "부르다",
+            "부끄러움",
+            "조절",
+            "남자"
+          ],
+          "a": 3,
+          "e": "\"남자\" (namja) — man"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"seat\")",
+          "o": [
+            "부회장",
+            "개막식",
+            "의도",
+            "자리"
+          ],
+          "a": 3,
+          "e": "\"자리\" (jari) — seat, location"
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_4",
+      "date": "2026-12-30",
+      "level": "TOPIK 6",
+      "category": "Society",
+      "source": "SBS News",
+      "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917069&plink=RSSLINK&cooper=RSSREADER",
+      "localImage": "assets/reading/images/rss_20261230_4.jpg",
+      "readMinutes": 3,
+      "titleKo": "본회의장 한준호 면전 \"거짓말!\"…모교엔 \"죄송\" 사과문",
+      "titleRoman": "bonhoeuijang hanjunho myeonjeon \"geojinmal!\"…mogyoen \"joesong\" sagwamun",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "한준호 행정안전부 장관이 연말 국회에 참석했다가 이번에도 야당 의원들의 사퇴 압박 속에 체면을 구겼습니다.",
+          "roman": "hanjunho haengjeonganjeonbu janggwani yeonmal gukoee chamseokaetdaga ibeonedo yadang uiwondeurui satoe apbak soge chemyeoneul gugyeotseumnida.",
+          "en": ""
+        },
+        {
+          "ko": "국회 토론회에 참석한 학생들도 한 장관에게 강한 반감을 드러냈는데요.",
+          "roman": "gukoe toronhoee chamseokan haksaengdeuldo han janggwanege ganghan bangameul deureonaenneundeyo.",
+          "en": ""
+        }
+      ],
+      "vocab": [
+        {
+          "word": "거짓말",
+          "roman": "geojinmal",
+          "meaning": "lie",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "장관",
+          "roman": "janggwan",
+          "meaning": "A government cabinet minister",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        },
+        {
+          "word": "연말",
+          "roman": "yeonmal",
+          "meaning": "The end, close of the year",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "국회",
+          "roman": "gukoe",
+          "meaning": "The National Assembly",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        },
+        {
+          "word": "체면",
+          "roman": "chemyeon",
+          "meaning": "face, honor, respectability",
+          "pos": "Noun",
+          "level": "TOPIK 6"
+        },
+        {
+          "word": "토론회",
+          "roman": "toronhoe",
+          "meaning": "A debating society/contest",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 0,
+        "TOPIK 2": 17,
+        "TOPIK 3": 17,
+        "TOPIK 4": 0,
+        "TOPIK 5": 50,
+        "TOPIK 6": 17
+      },
+      "quiz": [
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"lie\")",
+          "o": [
+            "거짓말",
+            "밀리다",
+            "애프터서비스",
+            "대중목욕탕"
+          ],
+          "a": 0,
+          "e": "\"거짓말\" (geojinmal) — lie"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"A government cabinet minister\")",
+          "o": [
+            "장관",
+            "길어지다",
+            "귀가",
+            "몸매"
+          ],
+          "a": 0,
+          "e": "\"장관\" (janggwan) — A government cabinet minister"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"The end\")",
+          "o": [
+            "수다",
+            "연말",
+            "날씬하다",
+            "불빛"
+          ],
+          "a": 1,
+          "e": "\"연말\" (yeonmal) — The end, close of the year"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"The National Assembly\")",
+          "o": [
+            "갈증",
+            "사례",
+            "국회",
+            "꺼내다"
+          ],
+          "a": 2,
+          "e": "\"국회\" (gukoe) — The National Assembly"
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_5",
+      "date": "2026-12-30",
+      "level": "TOPIK 3",
+      "category": "Society",
+      "source": "SBS News",
+      "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917066&plink=RSSLINK&cooper=RSSREADER",
+      "localImage": "assets/reading/images/rss_20261230_5.jpg",
+      "readMinutes": 3,
+      "titleKo": "김민석, 공감 확신한다는데…김의겸은 \"탄핵 자신 없다\"",
+      "titleRoman": "gimminseok, gonggam hwaksinhandaneunde…gimuigyeomeun \"tanhaek jasin eopda\"",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "조희대 대법원장 탄핵을 놓고 민주당 내부에선 엇갈린 목소리가 나왔습니다.",
+          "roman": "johuidae daebeobwonjang tanhaegeul noko minjudang naebueseon eotgallin moksoriga nawatseumnida.",
+          "en": ""
+        },
+        {
+          "ko": "당 대표는 국민적 공감을 확신한다고 밝혔지만, 정작 탄핵소추단 소속 의원은 기각되지 않을 거라고 장담하기엔 자신이 없다는 취지로 말했습니다.전연남 기자입니다.",
+          "roman": "dang daepyoneun gungminjeok gonggameul hwaksinhandago bakyeotjiman, jeongjak tanhaeksochudan sosok uiwoneun gigakdoeji aneul georago jangdamhagien jasini eopdaneun chwijiro malhaetseumnida.jeonyeonnam gijaimnida.",
+          "en": ""
+        }
+      ],
+      "vocab": [
+        {
+          "word": "공감",
+          "roman": "gonggam",
+          "meaning": "fellow feeling, sympathy",
+          "pos": "Noun",
+          "level": "TOPIK 6"
+        },
+        {
+          "word": "자신",
+          "roman": "jasin",
+          "meaning": "myself, own",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "없다",
+          "roman": "eopda",
+          "meaning": "none, no, not",
+          "pos": "Adjective",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "목소리",
+          "roman": "moksori",
+          "meaning": "voice",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "대표",
+          "roman": "daepyo",
+          "meaning": "representative",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "국민적",
+          "roman": "gungminjeok",
+          "meaning": "National or for citizens",
+          "pos": "Noun",
+          "level": "TOPIK 6"
+        },
+        {
+          "word": "소속",
+          "roman": "sosok",
+          "meaning": "Belong to, attached to",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        },
+        {
+          "word": "의원",
+          "roman": "uiwon",
+          "meaning": "A member",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 38,
+        "TOPIK 2": 0,
+        "TOPIK 3": 12,
+        "TOPIK 4": 0,
+        "TOPIK 5": 25,
+        "TOPIK 6": 25
+      },
+      "quiz": [
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"fellow feeling\")",
+          "o": [
+            "공감",
+            "취업난",
+            "전하다",
+            "동창회"
+          ],
+          "a": 0,
+          "e": "\"공감\" (gonggam) — fellow feeling, sympathy"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"myself\")",
+          "o": [
+            "자신",
+            "입국",
+            "벌레",
+            "여행자"
+          ],
+          "a": 0,
+          "e": "\"자신\" (jasin) — myself, own"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"none\")",
+          "o": [
+            "환송회",
+            "달콤하다",
+            "복통",
+            "없다"
+          ],
+          "a": 3,
+          "e": "\"없다\" (eopda) — none, no, not"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"voice\")",
+          "o": [
+            "선호하다",
+            "한의사",
+            "목소리",
+            "천둥"
+          ],
+          "a": 2,
+          "e": "\"목소리\" (moksori) — voice"
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_6",
+      "date": "2026-12-30",
+      "level": "TOPIK 4",
+      "category": "Society",
+      "source": "SBS News",
+      "sourceUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917061&plink=RSSLINK&cooper=RSSREADER",
+      "localImage": "assets/reading/images/rss_20261230_6.jpg",
+      "readMinutes": 3,
+      "titleKo": "쿠바대사 \"미국 다 거짓말\"…\"추가 침공 시엔\" 입장 냈다 [긴급 인터뷰]",
+      "titleRoman": "kubadaesa \"miguk da geojinmal\"…\"chuga chimgong sien\" ipjang naetda [gingeup inteobyu]",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "쿠바는 군사적으로 맞설 각오까지 내비치고 있는데요.",
+          "roman": "kubaneun gunsajeogeuro matseol gagokkaji naebichigo inneundeyo.",
+          "en": ""
+        },
+        {
+          "ko": "저희가 이런 쿠바의 입장을 좀 더 자세히 듣기 위해 주한 쿠바대사를 직접 만났습니다.노동규 기자입니다.",
+          "roman": "jeohuiga ireon kubaui ipjangeul jom deo jasehi deutgi wihae juhan kubadaesareul jikjeop mannatseumnida.nodonggyu gijaimnida.",
+          "en": ""
+        }
+      ],
+      "vocab": [
+        {
+          "word": "미국",
+          "roman": "miguk",
+          "meaning": "The United States",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "거짓말",
+          "roman": "geojinmal",
+          "meaning": "lie",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "추가",
+          "roman": "chuga",
+          "meaning": "adding",
+          "pos": "Noun",
+          "level": "TOPIK 4"
+        },
+        {
+          "word": "입장",
+          "roman": "ipjang",
+          "meaning": "admission",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "긴급",
+          "roman": "gingeup",
+          "meaning": "Emergency",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        },
+        {
+          "word": "인터뷰",
+          "roman": "inteobyu",
+          "meaning": "Interview",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "저희",
+          "roman": "jeohui",
+          "meaning": "we",
+          "pos": "Pronoun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "이런",
+          "roman": "ireon",
+          "meaning": "this, such ~",
+          "pos": "Determiner",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "자세히",
+          "roman": "jasehi",
+          "meaning": "in detail",
+          "pos": "Adverb",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "듣기",
+          "roman": "deutgi",
+          "meaning": "listening, hearing",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "주한",
+          "roman": "juhan",
+          "meaning": "Residing in korea",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        },
+        {
+          "word": "직접",
+          "roman": "jikjeop",
+          "meaning": "directly, direct",
+          "pos": "Adverb",
+          "level": "TOPIK 1"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 17,
+        "TOPIK 2": 33,
+        "TOPIK 3": 25,
+        "TOPIK 4": 8,
+        "TOPIK 5": 17,
+        "TOPIK 6": 0
+      },
+      "quiz": [
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"The United States\")",
+          "o": [
+            "미국",
+            "메우다",
+            "뛰다",
+            "소망"
+          ],
+          "a": 0,
+          "e": "\"미국\" (miguk) — The United States"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"lie\")",
+          "o": [
+            "왕자",
+            "거짓말",
+            "부정",
+            "졸다"
+          ],
+          "a": 1,
+          "e": "\"거짓말\" (geojinmal) — lie"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"adding\")",
+          "o": [
+            "추가",
+            "해치다",
+            "삼거리",
+            "계산하다"
+          ],
+          "a": 0,
+          "e": "\"추가\" (chuga) — adding"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"admission\")",
+          "o": [
+            "소변",
+            "남대문",
+            "끼다",
+            "입장"
+          ],
+          "a": 3,
+          "e": "\"입장\" (ipjang) — admission"
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_7",
+      "date": "2026-12-30",
+      "level": "TOPIK 5",
+      "category": "Society & Culture",
+      "source": "Hankyoreh",
+      "sourceUrl": "https://www.hani.co.kr/arti/society/media/1294426.html",
+      "localImage": "",
+      "readMinutes": 3,
+      "titleKo": "‘YTN 민영화’ 2년10개월 만에 뒤집혀…법정 공방 불씨 남아",
+      "titleRoman": "‘YTN minyeonghwa’ 2nyeon10gaewol mane dwijipyeo…beopjeong gongbang bulssi nama",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "‘YTN 민영화’ 2년10개월 만에 뒤집혀…법정 공방 불씨 남아",
+          "roman": "‘YTN minyeonghwa’ 2nyeon10gaewol mane dwijipyeo…beopjeong gongbang bulssi nama",
+          "en": ""
+        }
+      ],
+      "vocab": [
+        {
+          "word": "개월",
+          "roman": "gaewol",
+          "meaning": "Each and every month",
+          "pos": "Bound Noun",
+          "level": "TOPIK 2"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 0,
+        "TOPIK 2": 100,
+        "TOPIK 3": 0,
+        "TOPIK 4": 0,
+        "TOPIK 5": 0,
+        "TOPIK 6": 0
+      },
+      "quiz": [
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"Each and every month\")",
+          "o": [
+            "개월",
+            "에이즈",
+            "해결",
+            "증권사"
+          ],
+          "a": 0,
+          "e": "\"개월\" (gaewol) — Each and every month"
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_8",
+      "date": "2026-12-30",
+      "level": "TOPIK 6",
+      "category": "Society & Culture",
+      "source": "Hankyoreh",
+      "sourceUrl": "https://www.hani.co.kr/arti/society/society_general/1294425.html",
+      "localImage": "",
+      "readMinutes": 3,
+      "titleKo": "‘대북송금 수사’ 사과 이정현 검찰총장 후보로…“막중한 책임감 느껴”",
+      "titleRoman": "‘daebuksonggeum susa’ sagwa ijeonghyeon geomchalchongjang huboro…“makjunghan chaegimgam neukkyeo”",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "‘대북송금 수사’ 사과 이정현 검찰총장 후보로…“막중한 책임감 느껴”",
+          "roman": "‘daebuksonggeum susa’ sagwa ijeonghyeon geomchalchongjang huboro…“makjunghan chaegimgam neukkyeo”",
+          "en": ""
+        }
+      ],
+      "vocab": [
+        {
+          "word": "수사",
+          "roman": "susa",
+          "meaning": "rhetoric",
+          "pos": "Noun",
+          "level": "TOPIK 6"
+        },
+        {
+          "word": "사과",
+          "roman": "sagwa",
+          "meaning": "apple",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "후보",
+          "roman": "hubo",
+          "meaning": "candidate",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "책임감",
+          "roman": "chaegimgam",
+          "meaning": "a feeling of responsibility",
+          "pos": "Noun",
+          "level": "TOPIK 6"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 25,
+        "TOPIK 2": 0,
+        "TOPIK 3": 25,
+        "TOPIK 4": 0,
+        "TOPIK 5": 0,
+        "TOPIK 6": 50
+      },
+      "quiz": [
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"rhetoric\")",
+          "o": [
+            "저리",
+            "수석",
+            "수사",
+            "얇다"
+          ],
+          "a": 2,
+          "e": "\"수사\" (susa) — rhetoric"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"apple\")",
+          "o": [
+            "열차",
+            "눌러쓰다",
+            "사과",
+            "밀려오다"
+          ],
+          "a": 2,
+          "e": "\"사과\" (sagwa) — apple"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"candidate\")",
+          "o": [
+            "후보",
+            "그만두다",
+            "작품",
+            "부정확"
+          ],
+          "a": 0,
+          "e": "\"후보\" (hubo) — candidate"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"a feeling of responsibility\")",
+          "o": [
+            "책임감",
+            "특산물",
+            "장식",
+            "과장"
+          ],
+          "a": 0,
+          "e": "\"책임감\" (chaegimgam) — a feeling of responsibility"
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_9",
+      "date": "2026-12-30",
+      "level": "TOPIK 3",
+      "category": "Society & Culture",
+      "source": "Hankyoreh",
+      "sourceUrl": "https://www.hani.co.kr/arti/politics/politics_general/1294424.html",
+      "localImage": "",
+      "readMinutes": 3,
+      "titleKo": "김민석, 친청계에 “윤리위 비판, 못 들은 척 넘어가는 것도 연말까지”",
+      "titleRoman": "gimminseok, chincheonggyee “yulliwi bipan, mot deureun cheok neomeoganeun geotdo yeonmalkkaji”",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "김민석, 친청계에 “윤리위 비판, 못 들은 척 넘어가는 것도 연말까지”",
+          "roman": "gimminseok, chincheonggyee “yulliwi bipan, mot deureun cheok neomeoganeun geotdo yeonmalkkaji”",
+          "en": ""
+        }
+      ],
+      "vocab": [
+        {
+          "word": "비판",
+          "roman": "bipan",
+          "meaning": "criticism,a comment",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 0,
+        "TOPIK 2": 0,
+        "TOPIK 3": 0,
+        "TOPIK 4": 0,
+        "TOPIK 5": 100,
+        "TOPIK 6": 0
+      },
+      "quiz": [
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"criticism\")",
+          "o": [
+            "비판",
+            "겨자",
+            "못지않다",
+            "팝송"
+          ],
+          "a": 0,
+          "e": "\"비판\" (bipan) — criticism,a comment"
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_10",
+      "date": "2026-12-30",
+      "level": "TOPIK 4",
+      "category": "Economy & Trends",
+      "source": "MK News",
+      "sourceUrl": "https://www.mk.co.kr/news/society/12246499",
+      "localImage": "assets/reading/images/rss_20261230_10.jpg",
+      "readMinutes": 3,
+      "titleKo": "AI 안경 쓰고 공무원 필기시험?…서울시 “앞으론 면접서 걸러드려요”",
+      "titleRoman": "AI angyeong sseugo gongmuwon pilgisiheom?…seoulsi “apeuron myeonjeopseo geolleodeuryeoyo”",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "필기 합격자 최대 1.5배로 확대 면접 평가 강화로 직무역량 검증 시험장 내 부정행위 차단도 강화서울시가 공무원 채용시험에서 필기시험 합격 인원을 최종 선발 예정 인원의 최대 1...",
+          "roman": "pilgi hapgyeokja choedae 1.5baero hwakdae myeonjeop pyeongga ganghwaro jingmuyeongnyang geomjeung siheomjang nae bujeonghaengwi chadando ganghwaseoulsiga gongmuwon chaeyongsiheomeseo pilgisiheom hapgyeok inwoneul choejong seonbal yejeong inwonui choedae 1...",
+          "en": ""
+        }
+      ],
+      "vocab": [
+        {
+          "word": "안경",
+          "roman": "angyeong",
+          "meaning": "glasses",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "공무원",
+          "roman": "gongmuwon",
+          "meaning": "public official",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "필기",
+          "roman": "pilgi",
+          "meaning": "notetaking, script",
+          "pos": "Noun",
+          "level": "TOPIK 6"
+        },
+        {
+          "word": "합격자",
+          "roman": "hapgyeokja",
+          "meaning": "successful candidate, winner",
+          "pos": "Noun",
+          "level": "TOPIK 4"
+        },
+        {
+          "word": "최대",
+          "roman": "choedae",
+          "meaning": "maximum",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "확대",
+          "roman": "hwakdae",
+          "meaning": "amplification, distension, enlargement, expansion, increase, magnification",
+          "pos": "Noun",
+          "level": "TOPIK 6"
+        },
+        {
+          "word": "면접",
+          "roman": "myeonjeop",
+          "meaning": "interview",
+          "pos": "Noun",
+          "level": "TOPIK 4"
+        },
+        {
+          "word": "평가",
+          "roman": "pyeongga",
+          "meaning": "evaluation",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "합격",
+          "roman": "hapgyeok",
+          "meaning": "pass",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "인원",
+          "roman": "inwon",
+          "meaning": "number of people",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "최종",
+          "roman": "choejong",
+          "meaning": "last, final",
+          "pos": "Noun",
+          "level": "TOPIK 4"
+        },
+        {
+          "word": "예정",
+          "roman": "yejeong",
+          "meaning": "plans",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 8,
+        "TOPIK 2": 17,
+        "TOPIK 3": 33,
+        "TOPIK 4": 25,
+        "TOPIK 5": 0,
+        "TOPIK 6": 17
+      },
+      "quiz": [
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"glasses\")",
+          "o": [
+            "독하다",
+            "안경",
+            "긴장",
+            "전시하다"
+          ],
+          "a": 1,
+          "e": "\"안경\" (angyeong) — glasses"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"public official\")",
+          "o": [
+            "응시자",
+            "보름",
+            "일대",
+            "공무원"
+          ],
+          "a": 3,
+          "e": "\"공무원\" (gongmuwon) — public official"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"notetaking\")",
+          "o": [
+            "기혼",
+            "필기",
+            "불가능",
+            "가득"
+          ],
+          "a": 1,
+          "e": "\"필기\" (pilgi) — notetaking, script"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"successful candidate\")",
+          "o": [
+            "지난달",
+            "작동",
+            "친척",
+            "합격자"
+          ],
+          "a": 3,
+          "e": "\"합격자\" (hapgyeokja) — successful candidate, winner"
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_11",
+      "date": "2026-12-30",
+      "level": "TOPIK 5",
+      "category": "Economy & Trends",
+      "source": "MK News",
+      "sourceUrl": "https://www.mk.co.kr/news/politics/12246491",
+      "localImage": "assets/reading/images/rss_20261230_11.jpg",
+      "readMinutes": 3,
+      "titleKo": "김어준, 대학생엔 “조희대 탄핵 사유 읽어라”…중고생 집회엔 “기획자 따로 있나”",
+      "titleRoman": "gimeojun, daehaksaengen “johuidae tanhaek sayu ilgeora”…junggosaeng jipoeen “gihoekja ttaro inna”",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "대학생엔 “국제적 공정에도 관심 가져야” 중고생 집회엔 “기획자·돈 댄 사람 등장” 의혹 제기 10대 정치 밈 확산도 경고방송인 김어준 씨가 조희대 대법원장 탄핵소추에 반대하며 거..",
+          "roman": "daehaksaengen “gukjejeok gongjeongedo gwansim gajyeoya” junggosaeng jipoeen “gihoekja·don daen saram deungjang” uihok jegi 10dae jeongchi mim hwaksando gyeonggobangsongin gimeojun ssiga johuidae daebeobwonjang tanhaeksochue bandaehamyeo geo..",
+          "en": ""
+        }
+      ],
+      "vocab": [
+        {
+          "word": "따로",
+          "roman": "ttaro",
+          "meaning": "separately",
+          "pos": "Adverb",
+          "level": "TOPIK 2"
+        },
+        {
+          "word": "국제적",
+          "roman": "gukjejeok",
+          "meaning": "International",
+          "pos": "Noun",
+          "level": "TOPIK 6"
+        },
+        {
+          "word": "관심",
+          "roman": "gwansim",
+          "meaning": "attention, interest",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "사람",
+          "roman": "saram",
+          "meaning": "person, man",
+          "pos": "Noun",
+          "level": "TOPIK 1"
+        },
+        {
+          "word": "등장",
+          "roman": "deungjang",
+          "meaning": "appearance, entrance (on the screen, on the acting stage)",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        },
+        {
+          "word": "정치",
+          "roman": "jeongchi",
+          "meaning": "politics",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "확산",
+          "roman": "hwaksan",
+          "meaning": "the spreading out of sth, diffuseness, proliferation",
+          "pos": "Noun",
+          "level": "TOPIK 6"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 29,
+        "TOPIK 2": 14,
+        "TOPIK 3": 14,
+        "TOPIK 4": 0,
+        "TOPIK 5": 14,
+        "TOPIK 6": 29
+      },
+      "quiz": [
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"separately\")",
+          "o": [
+            "부르다",
+            "이따가",
+            "나물",
+            "따로"
+          ],
+          "a": 3,
+          "e": "\"따로\" (ttaro) — separately"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"International\")",
+          "o": [
+            "소홀히",
+            "데이트",
+            "국제적",
+            "엉뚱하다"
+          ],
+          "a": 2,
+          "e": "\"국제적\" (gukjejeok) — International"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"attention\")",
+          "o": [
+            "예전",
+            "감기약",
+            "관심",
+            "표지판"
+          ],
+          "a": 2,
+          "e": "\"관심\" (gwansim) — attention, interest"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"person\")",
+          "o": [
+            "예전",
+            "사람",
+            "일어서다",
+            "거짓"
+          ],
+          "a": 1,
+          "e": "\"사람\" (saram) — person, man"
+        }
+      ]
+    },
+    {
+      "id": "rss_20261230_12",
+      "date": "2026-12-30",
+      "level": "TOPIK 6",
+      "category": "Economy & Trends",
+      "source": "MK News",
+      "sourceUrl": "https://www.mk.co.kr/news/stock/12246468",
+      "localImage": "assets/reading/images/rss_20261230_12.jpg",
+      "readMinutes": 3,
+      "titleKo": "5년째 반성문 쓰는 증권사…센터장도 “참으로 곤혹스러운 증시”",
+      "titleRoman": "5nyeonjjae banseongmun sseuneun jeunggwonsa…senteojangdo “chameuro gonhokseureoun jeungsi”",
+      "titleEn": "",
+      "paragraphs": [
+        {
+          "ko": "신영證 리서치센터 17명 반성문 반도체쏠림·금리에 전망빗나가 이익 맞히고 주가 흐름 놓치기도신영증권 리서치센터가 30일 연구원 17명의 반성을 담은 보고서 ‘2026년 나의 실수’..",
+          "roman": "sinyeong證 riseochisenteo 17myeong banseongmun bandochessollim·geumrie jeonmangbinnaga iik machigo juga heureum notchigidosinyeongjeunggwon riseochisenteoga 30il yeonguwon 17myeongui banseongeul dameun bogoseo ‘2026nyeon naui silsu’..",
+          "en": ""
+        }
+      ],
+      "vocab": [
+        {
+          "word": "증권사",
+          "roman": "jeunggwonsa",
+          "meaning": "Securities corporation",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        },
+        {
+          "word": "참으로",
+          "roman": "chameuro",
+          "meaning": "of a truth",
+          "pos": "Adverb",
+          "level": "TOPIK 5"
+        },
+        {
+          "word": "이익",
+          "roman": "iik",
+          "meaning": "profit",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "흐름",
+          "roman": "heureum",
+          "meaning": "Flowing, a stream/current",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        },
+        {
+          "word": "연구원",
+          "roman": "yeonguwon",
+          "meaning": "Researcher",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        },
+        {
+          "word": "명의",
+          "roman": "myeongui",
+          "meaning": "name,title",
+          "pos": "Noun",
+          "level": "TOPIK 5"
+        },
+        {
+          "word": "반성",
+          "roman": "banseong",
+          "meaning": "introspection, self-contemplation",
+          "pos": "Noun",
+          "level": "TOPIK 4"
+        },
+        {
+          "word": "보고서",
+          "roman": "bogoseo",
+          "meaning": "(written) report",
+          "pos": "Noun",
+          "level": "TOPIK 3"
+        },
+        {
+          "word": "실수",
+          "roman": "silsu",
+          "meaning": "mistake, failure",
+          "pos": "Noun",
+          "level": "TOPIK 2"
+        }
+      ],
+      "topikBreakdown": {
+        "TOPIK 1": 0,
+        "TOPIK 2": 11,
+        "TOPIK 3": 22,
+        "TOPIK 4": 11,
+        "TOPIK 5": 56,
+        "TOPIK 6": 0
+      },
+      "quiz": [
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"Securities corporation\")",
+          "o": [
+            "세탁",
+            "선생님",
+            "증권사",
+            "악수"
+          ],
+          "a": 2,
+          "e": "\"증권사\" (jeunggwonsa) — Securities corporation"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"of a truth\")",
+          "o": [
+            "독하다",
+            "태국",
+            "참으로",
+            "청소하다"
+          ],
+          "a": 2,
+          "e": "\"참으로\" (chameuro) — of a truth"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"profit\")",
+          "o": [
+            "이익",
+            "연말",
+            "콘서트",
+            "아아"
+          ],
+          "a": 0,
+          "e": "\"이익\" (iik) — profit"
+        },
+        {
+          "q": "다음 뜻에 알맞은 한국어 단어는 무엇입니까? (\"Flowing\")",
+          "o": [
+            "마음대로",
+            "흐름",
+            "리모컨",
+            "중요하다"
+          ],
+          "a": 1,
+          "e": "\"흐름\" (heureum) — Flowing, a stream/current"
+        }
+      ]
+    }
+  ]
+}
